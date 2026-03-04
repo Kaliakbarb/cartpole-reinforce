@@ -4,3 +4,4 @@
 - tweak help text
 - simplify error handling
 - polish help text
+- clean up config handling
