@@ -5,3 +5,4 @@
 - simplify error handling
 - polish help text
 - clean up config handling
+- fix config handling
