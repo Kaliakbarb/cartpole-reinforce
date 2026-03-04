@@ -7,3 +7,4 @@
 - clean up config handling
 - fix config handling
 - rework output formatting
+- simplify main loop
