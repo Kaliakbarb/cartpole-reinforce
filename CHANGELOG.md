@@ -6,3 +6,4 @@
 - polish help text
 - clean up config handling
 - fix config handling
+- rework output formatting
