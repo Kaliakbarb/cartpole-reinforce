@@ -8,3 +8,4 @@
 - fix config handling
 - rework output formatting
 - simplify main loop
+- polish state handling
