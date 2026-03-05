@@ -9,3 +9,4 @@
 - rework output formatting
 - simplify main loop
 - polish state handling
+- simplify hyperparameters
