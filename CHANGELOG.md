@@ -10,3 +10,4 @@
 - simplify main loop
 - polish state handling
 - simplify hyperparameters
+- rework startup flow
