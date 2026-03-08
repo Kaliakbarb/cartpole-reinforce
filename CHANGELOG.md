@@ -14,3 +14,4 @@
 - simplify config handling
 - simplify docs wording
 - improve naming
+- improve input parsing
