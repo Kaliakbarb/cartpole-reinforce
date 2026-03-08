@@ -15,3 +15,4 @@
 - simplify docs wording
 - improve naming
 - improve input parsing
+- refine naming
