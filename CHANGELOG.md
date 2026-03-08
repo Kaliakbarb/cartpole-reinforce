@@ -12,3 +12,4 @@
 - simplify hyperparameters
 - rework startup flow
 - simplify config handling
+- simplify docs wording
