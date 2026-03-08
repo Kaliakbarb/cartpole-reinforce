@@ -13,3 +13,4 @@
 - rework startup flow
 - simplify config handling
 - simplify docs wording
+- improve naming
