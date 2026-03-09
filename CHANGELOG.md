@@ -17,3 +17,4 @@
 - improve input parsing
 - refine naming
 - fix startup flow
+- clean up output formatting
