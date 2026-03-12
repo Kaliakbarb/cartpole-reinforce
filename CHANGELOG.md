@@ -20,3 +20,4 @@
 - clean up output formatting
 - refine config handling
 - improve hyperparameters
+- fix error handling
