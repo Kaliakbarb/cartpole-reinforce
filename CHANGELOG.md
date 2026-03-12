@@ -19,3 +19,4 @@
 - fix startup flow
 - clean up output formatting
 - refine config handling
+- improve hyperparameters
