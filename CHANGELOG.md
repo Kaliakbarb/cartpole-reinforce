@@ -21,3 +21,4 @@
 - refine config handling
 - improve hyperparameters
 - fix error handling
+- adjust validation
