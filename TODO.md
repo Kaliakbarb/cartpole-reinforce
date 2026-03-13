@@ -10,3 +10,4 @@
 - [ ] add colors to output
 - [ ] performance pass
 - [ ] publish a small demo
+- [ ] add plots of the training curve
