@@ -26,3 +26,4 @@
 - simplify edge case handling
 - tweak startup flow
 - improve main loop
+- polish config handling
