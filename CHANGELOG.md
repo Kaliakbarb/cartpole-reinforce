@@ -24,3 +24,4 @@
 - adjust validation
 - improve config handling
 - simplify edge case handling
+- tweak startup flow
