@@ -27,3 +27,4 @@
 - tweak startup flow
 - improve main loop
 - polish config handling
+- simplify input parsing
