@@ -11,3 +11,4 @@
 - tried a bigger hidden layer, no gain past 32 units
 - sketched v2 of the interface on paper
 - learning rate 0.5 diverges, 0.1 is stable
+- renamed things until the code read like a sentence
