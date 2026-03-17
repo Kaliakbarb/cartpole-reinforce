@@ -15,3 +15,4 @@
 - [ ] add examples to the readme
 - [ ] sweep learning rates
 - [ ] add tests
+- [ ] handle unicode input
