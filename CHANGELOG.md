@@ -28,3 +28,4 @@
 - improve main loop
 - polish config handling
 - simplify input parsing
+- refine hyperparameters
