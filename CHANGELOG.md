@@ -30,3 +30,4 @@
 - simplify input parsing
 - refine hyperparameters
 - tighten help text
+- simplify output formatting
