@@ -29,3 +29,4 @@
 - polish config handling
 - simplify input parsing
 - refine hyperparameters
+- tighten help text
