@@ -32,3 +32,4 @@
 - tighten help text
 - simplify output formatting
 - improve error handling
+- tighten state handling
