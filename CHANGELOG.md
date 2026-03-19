@@ -31,3 +31,4 @@
 - refine hyperparameters
 - tighten help text
 - simplify output formatting
+- improve error handling
