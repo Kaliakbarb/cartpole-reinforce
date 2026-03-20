@@ -34,3 +34,4 @@
 - improve error handling
 - tighten state handling
 - simplify help text
+- simplify startup flow
