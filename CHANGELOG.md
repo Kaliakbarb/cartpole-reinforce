@@ -36,3 +36,4 @@
 - simplify help text
 - simplify startup flow
 - adjust hyperparameters
+- rework hyperparameters
