@@ -35,3 +35,4 @@
 - tighten state handling
 - simplify help text
 - simplify startup flow
+- adjust hyperparameters
