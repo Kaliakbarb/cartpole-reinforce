@@ -21,3 +21,4 @@
 - [ ] add a CI workflow
 - [ ] refactor into modules
 - [ ] add colors to output
+- [ ] performance pass
