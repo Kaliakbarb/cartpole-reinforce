@@ -39,3 +39,4 @@
 - rework hyperparameters
 - refine help text
 - rework naming
+- tweak main loop
