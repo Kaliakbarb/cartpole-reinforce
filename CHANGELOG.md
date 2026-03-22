@@ -38,3 +38,4 @@
 - adjust hyperparameters
 - rework hyperparameters
 - refine help text
+- rework naming
