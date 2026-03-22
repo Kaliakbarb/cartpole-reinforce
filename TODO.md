@@ -24,3 +24,4 @@
 - [ ] performance pass
 - [ ] publish a small demo
 - [ ] add plots of the training curve
+- [ ] support a config file
