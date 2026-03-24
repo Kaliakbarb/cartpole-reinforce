@@ -26,3 +26,4 @@
 - [ ] add plots of the training curve
 - [ ] support a config file
 - [ ] add examples to the readme
+- [ ] sweep learning rates
