@@ -43,3 +43,4 @@
 - clean up edge case handling
 - adjust logging
 - rework validation
+- tighten naming
