@@ -17,3 +17,4 @@
 - seeded runs to make results reproducible
 - removed dead code left from the prototype
 - profiled the slow path, most of the time is the inner loop
+- edge case: empty input used to crash, fixed
