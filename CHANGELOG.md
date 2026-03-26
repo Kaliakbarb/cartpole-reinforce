@@ -41,3 +41,4 @@
 - rework naming
 - tweak main loop
 - clean up edge case handling
+- adjust logging
