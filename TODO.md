@@ -27,3 +27,4 @@
 - [ ] support a config file
 - [ ] add examples to the readme
 - [ ] sweep learning rates
+- [ ] add tests
