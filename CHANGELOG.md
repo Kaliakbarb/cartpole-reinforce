@@ -40,3 +40,4 @@
 - refine help text
 - rework naming
 - tweak main loop
+- clean up edge case handling
