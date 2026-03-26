@@ -42,3 +42,4 @@
 - tweak main loop
 - clean up edge case handling
 - adjust logging
+- rework validation
