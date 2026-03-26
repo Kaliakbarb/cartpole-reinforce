@@ -44,3 +44,4 @@
 - adjust logging
 - rework validation
 - tighten naming
+- polish logging
