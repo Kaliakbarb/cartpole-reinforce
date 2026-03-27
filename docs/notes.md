@@ -19,3 +19,4 @@
 - profiled the slow path, most of the time is the inner loop
 - edge case: empty input used to crash, fixed
 - tried a bigger hidden layer, no gain past 32 units
+- sketched v2 of the interface on paper
