@@ -45,3 +45,4 @@
 - rework validation
 - tighten naming
 - polish logging
+- adjust main loop
