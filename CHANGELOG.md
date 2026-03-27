@@ -46,3 +46,4 @@
 - tighten naming
 - polish logging
 - adjust main loop
+- improve edge case handling
