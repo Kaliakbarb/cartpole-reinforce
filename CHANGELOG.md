@@ -47,3 +47,4 @@
 - polish logging
 - adjust main loop
 - improve edge case handling
+- adjust state handling
