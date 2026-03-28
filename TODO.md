@@ -31,3 +31,4 @@
 - [ ] handle unicode input
 - [ ] better error messages
 - [ ] try a deeper net
+- [ ] add a CI workflow
