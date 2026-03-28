@@ -48,3 +48,4 @@
 - adjust main loop
 - improve edge case handling
 - adjust state handling
+- improve help text
