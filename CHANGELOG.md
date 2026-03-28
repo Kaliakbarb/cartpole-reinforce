@@ -49,3 +49,4 @@
 - improve edge case handling
 - adjust state handling
 - improve help text
+- tighten startup flow
