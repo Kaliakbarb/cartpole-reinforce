@@ -50,3 +50,4 @@
 - adjust state handling
 - improve help text
 - tighten startup flow
+- improve output formatting
