@@ -51,3 +51,4 @@
 - improve help text
 - tighten startup flow
 - improve output formatting
+- tweak error handling
