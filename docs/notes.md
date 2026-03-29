@@ -25,3 +25,4 @@
 - normalization details matter way more than expected
 - wrote down ideas from a paper I skimmed today
 - seeded runs to make results reproducible
+- removed dead code left from the prototype
