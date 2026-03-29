@@ -54,3 +54,4 @@
 - tweak error handling
 - polish docs wording
 - tighten hyperparameters
+- fix input parsing
