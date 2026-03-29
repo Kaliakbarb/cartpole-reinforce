@@ -24,3 +24,4 @@
 - renamed things until the code read like a sentence
 - normalization details matter way more than expected
 - wrote down ideas from a paper I skimmed today
+- seeded runs to make results reproducible
