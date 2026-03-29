@@ -26,3 +26,4 @@
 - wrote down ideas from a paper I skimmed today
 - seeded runs to make results reproducible
 - removed dead code left from the prototype
+- profiled the slow path, most of the time is the inner loop
