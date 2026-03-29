@@ -53,3 +53,4 @@
 - improve output formatting
 - tweak error handling
 - polish docs wording
+- tighten hyperparameters
